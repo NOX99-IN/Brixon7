@@ -34,7 +34,9 @@ export const pool =
   globalForDb.__arenaNextJsPostgresqlPool ??
   new Pool({
     connectionString: databaseUrl,
-    max: 10,
+    max: process.env.NODE_ENV === "production" ? 3 : 10,
+    idleTimeoutMillis: 10_000,
+    connectionTimeoutMillis: 10_000,
     ...(useSsl ? { ssl: { rejectUnauthorized: false } } : {}),
   });
 
