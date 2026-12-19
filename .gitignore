@@ -8,6 +8,9 @@
 /out/
 /build
 
+# Netlify local state
+/.netlify
+
 # Environment files
 .env
 .env.local
