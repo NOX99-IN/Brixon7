@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797615607706,
+      "tag": "0000_init_brixon7_schema",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #050507;
+  --bg-charcoal: #0b0c11;
+  --bg-elevated: #11131b;
+  --accent-purple: #7c3aed;
+  --accent-blue: #3b82f6;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #050507;
+  color: #f8fafc;
+}
+
+body {
+  background-color: #050507;
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Architectural dot grid */
+.bg-grid-obsidian {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.065) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Glassmorphism panels */
+.glass-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(20, 22, 32, 0.72) 0%,
+    rgba(11, 12, 18, 0.82) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-hover {
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(124, 58, 237, 0.42);
+  box-shadow: 0 20px 60px -24px rgba(124, 58, 237, 0.32),
+    0 0 0 1px rgba(59, 130, 246, 0.14);
+  transform: translateY(-2px);
+}
+
+/* Luminous gradient text */
+.text-gradient-electric {
+  background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 45%, #60a5fa 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Ambient animated orbs */
+@keyframes floatOrb {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(24px, -18px, 0) scale(1.06);
+  }
+}
+
+@keyframes pulseSlow {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.75;
+  }
+}
+
+.animate-orb {
+  animation: floatOrb 14s ease-in-out infinite;
+}
+
+.animate-orb-delayed {
+  animation: floatOrb 18s ease-in-out -6s infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulseSlow 7s ease-in-out infinite;
+}
+
+/* Custom sleek dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07080c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232635;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b405a;
+}
