@@ -39,6 +39,12 @@ export function Footer() {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-400">
               {siteConfig.footer.description}
             </p>
+            <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-400">
+              Brixon7 is the portfolio of Biswaranjan Pradhan, based in
+              Bhubaneswar, Odisha, India. Website and online booking services
+              for clinics, salons and gyms are offered under Kalinga Pixel
+              (@kalingapixel).
+            </p>
             <div className="mt-6 flex items-center gap-3">
               {siteConfig.social.github && (
                 <a
@@ -183,6 +189,23 @@ export function Footer() {
           <p>
             © {year} {siteConfig.brand.name}. {siteConfig.footer.copyright}
           </p>
+          <nav
+            aria-label="Legal"
+            className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2"
+          >
+            <Link href="/terms" className="transition hover:text-white">
+              Terms and Conditions
+            </Link>
+            <Link href="/privacy" className="transition hover:text-white">
+              Privacy Policy
+            </Link>
+            <Link href="/refund-policy" className="transition hover:text-white">
+              Refund and Cancellation Policy
+            </Link>
+            <Link href="/shipping-policy" className="transition hover:text-white">
+              Shipping Policy
+            </Link>
+          </nav>
           <p>
             {siteConfig.footer.badgeText}
           </p>

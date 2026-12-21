@@ -12,4 +12,4 @@ Thank you for purchasing from the Brixon7 Digital Marketplace!
 2. Import components directly into your Next.js App Router project.
 
 License: Commercial & Personal Projects (Unlimited End Products).
-Support: hello@brixon7.com
+Support: biswaranjanpradhanbiswa86@gmail.com
