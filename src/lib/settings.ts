@@ -223,10 +223,10 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
       "A self-sustaining, continuously evolving personal digital empire where every application, template, service, and video creates compounding value for builders worldwide.",
   },
   contact: {
-    businessEmail: "hello@brixon7.com",
-    whatsappNumber: "+919876543210",
+    businessEmail: "biswaranjanpradhanbiswa86@gmail.com",
+    whatsappNumber: "+919124236518",
     whatsappPrefill: "Hi Brixon7! I'd like to discuss a project or product inquiry.",
-    location: "Bengaluru, India · Working Worldwide",
+    location: "Bhubaneswar, Odisha, India · Working Worldwide",
     availability: "Accepting select Q2/Q3 client builds & partnerships",
     responseTime: "Typically replies within 12–24 hours",
   },
@@ -261,6 +261,27 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   },
 };
 
+// Older seeded settings may still hold placeholder contact details; replace
+// those exact legacy values with the confirmed contact details.
+function normalizeContact(
+  contact: SiteConfig["contact"]
+): SiteConfig["contact"] {
+  return {
+    ...contact,
+    businessEmail:
+      contact.businessEmail === "hello@brixon7.com"
+        ? DEFAULT_SITE_CONFIG.contact.businessEmail
+        : contact.businessEmail,
+    whatsappNumber:
+      contact.whatsappNumber.replace(/[^\d]/g, "") === "919876543210"
+        ? DEFAULT_SITE_CONFIG.contact.whatsappNumber
+        : contact.whatsappNumber,
+    location: contact.location.startsWith("Bengaluru, India")
+      ? DEFAULT_SITE_CONFIG.contact.location
+      : contact.location,
+  };
+}
+
 export async function getSiteConfig(): Promise<SiteConfig> {
   try {
     const rows = await db.select().from(siteSettings);
@@ -294,10 +315,10 @@ export async function getSiteConfig(): Promise<SiteConfig> {
         ...DEFAULT_SITE_CONFIG.about,
         ...((map.get("about") as Partial<SiteConfig["about"]>) ?? {}),
       },
-      contact: {
+      contact: normalizeContact({
         ...DEFAULT_SITE_CONFIG.contact,
         ...((map.get("contact") as Partial<SiteConfig["contact"]>) ?? {}),
-      },
+      }),
       youtube: {
         ...DEFAULT_SITE_CONFIG.youtube,
         ...((map.get("youtube") as Partial<SiteConfig["youtube"]>) ?? {}),

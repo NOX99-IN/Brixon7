@@ -195,7 +195,7 @@ export async function runSeed(): Promise<void> {
   // 5. Create real downloadable asset files on disk & Seed Products
   const uikitFile = await writePrivateAsset(
     "products/obsidian-glass-ui-kit-v2.md",
-    `# Brixon7 Obsidian Glass UI Kit v2.0\n\nThank you for purchasing from the Brixon7 Digital Marketplace!\n\n## Included Components\n- 65+ Dark-first Tailwind CSS v4 + React 19 components\n- Glassmorphism cards, command palettes, pricing matrices, SaaS sidebars\n- Design tokens (Obsidian #050507, Electric Purple #7C3AED, Electric Blue #3B82F6)\n\n## Quick Start\n1. Copy tokens into src/app/globals.css\n2. Import components directly into your Next.js App Router project.\n\nLicense: Commercial & Personal Projects (Unlimited End Products).\nSupport: hello@brixon7.com\n`
+    `# Brixon7 Obsidian Glass UI Kit v2.0\n\nThank you for purchasing from the Brixon7 Digital Marketplace!\n\n## Included Components\n- 65+ Dark-first Tailwind CSS v4 + React 19 components\n- Glassmorphism cards, command palettes, pricing matrices, SaaS sidebars\n- Design tokens (Obsidian #050507, Electric Purple #7C3AED, Electric Blue #3B82F6)\n\n## Quick Start\n1. Copy tokens into src/app/globals.css\n2. Import components directly into your Next.js App Router project.\n\nLicense: Commercial & Personal Projects (Unlimited End Products).\nSupport: biswaranjanpradhanbiswa86@gmail.com\n`
   );
 
   const nextjsFile = await writePrivateAsset(
