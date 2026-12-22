@@ -43,6 +43,23 @@ export default async function AboutPage() {
                 {about.intro}
               </p>
 
+              <p className="mt-4 text-base leading-relaxed text-slate-300">
+                Brixon7 is run by Biswaranjan Pradhan, based in Bhubaneswar,
+                Odisha, India. Under Kalinga Pixel (@kalingapixel), we build
+                websites and full-stack web apps for local businesses such
+                as clinics, salons and gyms, with online booking and
+                WhatsApp enquiry. A free demo design is offered before you
+                decide. See our{" "}
+                <Link href="/pricing" className="text-violet-300 hover:text-white">
+                  pricing
+                </Link>{" "}
+                or{" "}
+                <Link href="/contact" className="text-violet-300 hover:text-white">
+                  contact us
+                </Link>
+                .
+              </p>
+
               {/* Social Links */}
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 {social.github && (

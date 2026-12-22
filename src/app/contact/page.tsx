@@ -125,11 +125,24 @@ export default function ContactPage() {
                         Instant WhatsApp Chat
                       </p>
                       <p className="text-sm font-semibold text-white">
-                        Message on WhatsApp →
+                        +91 91242 36518
                       </p>
                     </div>
                   </a>
                 </div>
+
+                <p className="mt-4 text-sm text-slate-400">
+                  Instagram:{" "}
+                  <a
+                    href="https://instagram.com/kalingapixel"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="font-semibold text-white hover:text-violet-300"
+                  >
+                    @kalingapixel
+                  </a>{" "}
+                  (Kalinga Pixel, by Biswaranjan Pradhan)
+                </p>
 
                 <div className="mt-6 space-y-2.5 border-t border-white/10 pt-5 text-xs text-slate-400">
                   <p className="flex items-center gap-2">

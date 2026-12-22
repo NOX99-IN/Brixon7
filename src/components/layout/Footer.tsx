@@ -120,6 +120,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/pricing" className="transition hover:text-white">
+                  Pricing
+                </Link>
+              </li>
+              <li>
                 <Link href="/youtube" className="transition hover:text-white">
                   YouTube Hub
                 </Link>
